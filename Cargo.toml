@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "contracts/event_contract",
+    "contracts/payment_contract",
+    "contracts/ticket_contract",
+]
+
+[workspace.dependencies]
+soroban-sdk = "20.0.0"
